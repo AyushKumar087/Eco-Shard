@@ -82,7 +82,7 @@ const About = () => {
     {
       year: '2023',
       title: 'Platform Launch',
-      description: 'EcoScan officially launched with basic e-waste tracking capabilities'
+      description: 'EcoShard officially launched with basic e-waste tracking capabilities'
     },
     {
       year: '2023',
@@ -114,7 +114,7 @@ const About = () => {
         {/* Hero Section */}
         <section className="text-center mb-20 animate-slide-up">
           <Badge variant="outline" className="mb-4 bg-primary/10 text-primary border-primary/20">
-            🌱 About EcoScan
+            🌱 About EcoShard
           </Badge>
           <h1 className="text-5xl font-bold text-foreground mb-6">
             Building a Sustainable
@@ -122,7 +122,7 @@ const About = () => {
             Together
           </h1>
           <p className="text-xl text-muted-foreground max-w-4xl mx-auto leading-relaxed">
-            EcoScan is revolutionizing electronic waste management through innovative AI technology, 
+            EcoShard is revolutionizing electronic waste management through innovative AI technology, 
             blockchain transparency, and gamified engagement. We're on a mission to make sustainability 
             accessible, trackable, and rewarding for everyone.
           </p>
@@ -190,7 +190,7 @@ const About = () => {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold text-foreground mb-4">Our Core Values</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              The principles that guide everything we do at EcoScan
+              The principles that guide everything we do at EcoShard
             </p>
           </div>
 
@@ -346,7 +346,7 @@ const About = () => {
                       </div>
                       <div>
                         <h3 className="font-semibold text-foreground">Email Us</h3>
-                        <p className="text-muted-foreground">contact@ecoscan.com</p>
+                        <p className="text-muted-foreground">contact@EcoShard.com</p>
                       </div>
                     </div>
                   </CardContent>

@@ -33,7 +33,7 @@ const Navigation = () => {
               <Leaf className="absolute -top-1 -right-1 h-4 w-4 text-success animate-leaf-float" />
             </div>
             <span className="font-bold text-xl text-foreground hidden sm:block">
-              EcoScan
+              EcoShard
             </span>
           </Link>
 

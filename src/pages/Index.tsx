@@ -183,7 +183,7 @@ const Index = () => {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-foreground mb-4">
-                Why Choose EcoScan?
+                Why Choose EcoShard?
               </h2>
               <p className="text-xl text-muted-foreground">
                 Experience the future of sustainable e-waste management
@@ -262,7 +262,7 @@ const Index = () => {
         <div className="container mx-auto px-4 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
             <Recycle className="h-8 w-8 text-primary" />
-            <span className="text-2xl font-bold text-foreground">EcoScan</span>
+            <span className="text-2xl font-bold text-foreground">EcoShard</span>
           </div>
           <p className="text-muted-foreground mb-6">
             Smart E-Waste Management System - Building a Sustainable Future
@@ -274,7 +274,7 @@ const Index = () => {
             <Link to="/dashboard" className="hover:text-primary transition-colors">Dashboard</Link>
           </div>
           <p className="text-sm text-muted-foreground mt-6">
-            © 2024 EcoScan. All rights reserved. 🌱
+            © 2024 EcoShard. All rights reserved. 🌱
           </p>
         </div>
       </footer>
